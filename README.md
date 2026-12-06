@@ -1,0 +1,2 @@
+# interiores_practica_19
+Interruptor crepuscular
