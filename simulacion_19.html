@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 19. Interruptor crepuscular. Simulación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 19. Interruptor crepuscular. Simulación</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Práctica 19 (Interruptor crepuscular)</a></li>
+            <li><a href="rubrica_19.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_19.html">Esquema y montaje</a></li>
+            <li class="active"><a href="simulacion_19.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>19.- Interruptor crepuscular: simulación</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Prueba interactiva</h3>
+            <p>Cierra el interruptor I y varía la <strong>luz ambiente</strong> (o pulsa «Tapar fotocélula»). Cuando la luz baja del <strong>umbral</strong>, el crepuscular enciende la lámpara tras un <strong>retardo</strong> de 3 s; se apaga cuando la luz supera el umbral más la <strong>histéresis</strong>. No sustituye a la prueba en el taller.</p>
+            <div class="simboard">
+                <svg viewBox="0 0 440 180" role="img" aria-label="Modelo interactivo de interruptor crepuscular">
+                    <rect id="cielo" x="10" y="10" width="420" height="160" rx="8" fill="#38bdf8"/>
+                    <circle id="sol" cx="60" cy="45" r="18" fill="#fde047"/>
+                    <rect x="40" y="110" width="90" height="50" fill="#475569"/><path d="M30 112 L85 75 L140 112 Z" fill="#334155"/>
+                    <rect x="72" y="130" width="22" height="30" fill="#1e293b"/>
+                    <circle id="halo" cx="150" cy="105" r="40" fill="#fde047" opacity="0"/>
+                    <circle id="lamp" cx="150" cy="105" r="11" fill="#334e68" stroke="#e2e8f0" stroke-width="2"/>
+                    <rect x="200" y="95" width="26" height="34" rx="4" fill="#f8fafc" stroke="#475569"/>
+                    <circle id="foto" cx="213" cy="105" r="6" fill="#facc15"/>
+                    <rect id="tapa" x="203" y="97" width="20" height="16" rx="3" fill="#0f172a" opacity="0"/>
+                    <text x="213" y="145" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="700">sensor</text>
+                    <rect x="270" y="30" width="150" height="110" rx="6" fill="#0f172a" opacity="0.75"/>
+                    <text x="282" y="52" fill="#e2e8f0" font-size="11">Luz medida: <tspan id="lx" font-weight="700">--</tspan></text>
+                    <text x="282" y="72" fill="#e2e8f0" font-size="11">Umbral: <tspan id="um" font-weight="700">--</tspan></text>
+                    <text x="282" y="92" fill="#e2e8f0" font-size="11">Apagado a: <tspan id="hi" font-weight="700">--</tspan></text>
+                    <text x="282" y="112" fill="#e2e8f0" font-size="11">Contacto L-L1: <tspan id="ct" font-weight="700">--</tspan></text>
+                    <text x="282" y="130" fill="#fde047" font-size="10" id="ret"></text>
+                </svg>
+                <div id="simstate" style="font-weight:bold;margin:8px"></div>
+                <div id="simdet" style="font-size:0.9em;margin-bottom:8px;color:#d1e5ef;min-height:1.2em"></div>
+                <label style="color:#e2e8f0">Luz ambiente: <input type="range" id="luz" min="0" max="300" value="250"></label><br>
+                <label style="color:#e2e8f0">Umbral de encendido: <input type="range" id="umb" min="2" max="100" value="30"></label><br>
+                <button id="bI">Cerrar I</button>
+                <button id="bT">Tapar fotocélula</button>
+                <button id="bC">Ciclo día / noche</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">2. Observaciones en el taller</h3>
+            <ol>
+                <li>Con I cerrado y el umbral al máximo, tapa la fotocélula y mide con cronómetro el retardo de encendido.</li>
+                <li>Destápala y comprueba el apagado retardado.</li>
+                <li>Abre I y comprueba que la lámpara no enciende aunque tapes la fotocélula.</li>
+                <li>Si dispones de luxómetro, mide el nivel de luz al que enciende y al que apaga.</li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">3. Averías frecuentes</h3>
+            <table>
+                <thead><tr><th>Síntoma</th><th>Causa probable</th></tr></thead>
+                <tbody>
+                    <tr><td>No enciende nunca</td><td>I abierto, falta neutro en el crepuscular, L1 sin conectar o umbral demasiado bajo.</td></tr>
+                    <tr><td>Siempre encendida</td><td>Lámpara conectada a la fase en vez de a L1, umbral al máximo o fotocélula tapada o sucia.</td></tr>
+                    <tr><td>Se enciende y apaga continuamente de noche</td><td>La luz de la propia lámpara llega a la fotocélula.</td></tr>
+                    <tr><td>Se enciende demasiado pronto o tarde</td><td>Umbral mal ajustado o sensor mal orientado.</td></tr>
+                    <tr><td>Se apaga al pasar un coche</td><td>Retardo insuficiente o sensor orientado hacia la calzada.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Guion recomendado para el vídeo</h3>
+            <ol>
+                <li>Presentación del reto y del interruptor crepuscular.</li>
+                <li>Canalización y conductores de cada tramo.</li>
+                <li>Cableado del interruptor, el crepuscular y la lámpara.</li>
+                <li>Verificación con el polímetro sin tensión.</li>
+                <li>Prueba autorizada: tapar y destapar la fotocélula, efecto de I, medidas.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+<script>
+var iOn = false, tapada = false, cto = false, pend = null, t0 = 0, ciclo = null, fase = 0, H = 1.5, RET = 3000;
+function $(id){ return document.getElementById(id); }
+function luz(){ return tapada ? 0 : parseInt($('luz').value, 10); }
+function evaluar(){
+  if (!iOn) { cto = false; pend = null; return; }
+  var l = luz(), u = parseInt($('umb').value, 10), want = cto;
+  if (!cto && l < u) want = true;
+  if (cto && l > u * H) want = false;
+  if (want !== cto) {
+    if (pend !== want) { pend = want; t0 = Date.now(); }
+    else if (Date.now() - t0 >= RET) { cto = want; pend = null; }
+  } else pend = null;
+}
+function draw(){
+  var l = parseInt($('luz').value, 10), u = parseInt($('umb').value, 10), f = Math.min(1, l / 250);
+  $('cielo').setAttribute('fill', 'hsl(205,' + (30 + 50 * f) + '%,' + (10 + 50 * f) + '%)');
+  $('sol').setAttribute('opacity', f.toFixed(2));
+  $('tapa').setAttribute('opacity', tapada ? 1 : 0);
+  $('lamp').setAttribute('fill', cto ? '#fde047' : '#334e68');
+  $('halo').setAttribute('opacity', cto ? 0.5 : 0);
+  $('lx').textContent = luz() + ' lux'; $('um').textContent = u + ' lux'; $('hi').textContent = '> ' + Math.round(u * H) + ' lux';
+  $('ct').textContent = iOn ? (cto ? 'cerrado' : 'abierto') : 'sin tensión';
+  $('ret').textContent = pend !== null ? ('Retardo: ' + Math.max(0, Math.ceil((RET - (Date.now() - t0)) / 1000)) + ' s para ' + (pend ? 'encender' : 'apagar')) : '';
+  $('simstate').textContent = cto ? 'LÁMPARA ENCENDIDA' : 'LÁMPARA APAGADA';
+  $('simdet').textContent = !iOn ? 'Interruptor I abierto: el crepuscular no tiene tensión.' : (cto ? 'Luz por debajo del umbral: contacto L-L1 cerrado.' : 'Luz suficiente: contacto L-L1 abierto.');
+  $('bI').textContent = iOn ? 'Abrir I' : 'Cerrar I'; $('bI').classList.toggle('on', iOn);
+  $('bT').textContent = tapada ? 'Destapar fotocélula' : 'Tapar fotocélula';
+}
+setInterval(function(){ evaluar(); draw(); }, 200);
+$('bI').addEventListener('click', function(){ iOn = !iOn; evaluar(); draw(); });
+$('bT').addEventListener('click', function(){ tapada = !tapada; draw(); });
+$('luz').addEventListener('input', draw); $('umb').addEventListener('input', draw);
+$('bC').addEventListener('click', function(){
+  if (ciclo) { clearInterval(ciclo); ciclo = null; this.textContent = 'Ciclo día / noche'; return; }
+  this.textContent = 'Detener ciclo';
+  ciclo = setInterval(function(){ fase += 0.03; $('luz').value = Math.round(150 + 150 * Math.cos(fase)); draw(); }, 200);
+});
+draw();
+</script>
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
