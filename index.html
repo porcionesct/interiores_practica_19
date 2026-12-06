@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 19. Interruptor crepuscular. Descripción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Instalaciones eléctricas interiores</h1>
+        <p>Práctica 19. Interruptor crepuscular. Descripción</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="active"><a href="index.html">Práctica 19 (Interruptor crepuscular)</a></li>
+            <li><a href="rubrica_19.html">Rúbrica evaluación</a></li>
+            <li><a href="esquema_19.html">Esquema y montaje</a></li>
+            <li><a href="simulacion_19.html">Simulación</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="glosario.html">Glosario</a></li>
+            <li><a href="prl.html">Seguridad y PRL</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h2>19.- Encendido automático de un punto de luz mediante interruptor crepuscular con interruptor de servicio</h2>
+
+        <div class="section">
+            <h3 class="section-header">1. Descripción de la práctica</h3>
+            <p>En la entrada de una vivienda se desea que un <strong>punto de luz exterior (L)</strong> se <strong>encienda automáticamente al anochecer</strong> y se apague al amanecer. Para ello se instala un <strong>interruptor crepuscular</strong> de exterior con fotocélula incorporada (bornes de entrada L · N y de salida N · L1), precedido de un <strong>interruptor I</strong> que permite dejar fuera de servicio el automatismo.
+Como técnico/a en formación, deberás interpretar el plano, ejecutar la canalización, cablear el interruptor, el crepuscular y la lámpara, ajustar el umbral de luz, verificar el circuito, realizar las medidas eléctricas y comprobar su funcionamiento.</p>
+
+            <h3 class="section-header">2. Requisitos funcionales</h3>
+            <p><strong>2.1.- Alimentación:</strong> El circuito se alimenta a 230 V / 50 Hz desde la regleta de la caja de registro (F, N, T).</p>
+            <p><strong>2.2.- Interruptor I:</strong> Corta la <strong>fase</strong> que alimenta el interruptor crepuscular. Con I abierto, el automatismo queda sin tensión y la lámpara apagada.</p>
+            <p><strong>2.3.- Interruptor crepuscular:</strong> Se alimenta por sus bornes <strong>L</strong> (fase desde I) y <strong>N</strong>. Su contacto interno une L con la salida <strong>L1</strong> cuando el nivel de luz es inferior al <strong>umbral</strong> ajustado.</p>
+            <p><strong>2.4.- Lámpara:</strong> Se conecta entre la salida <strong>L1</strong> y el <strong>neutro</strong>.</p>
+            <p><strong>2.5.- Ajuste:</strong> El umbral de luz (lux) se regula con el potenciómetro del aparato. El crepuscular incorpora un <strong>retardo</strong> para no reaccionar ante cambios breves de luz (faros de coches, sombras, relámpagos).</p>
+            <div class="aviso">Consulta la hoja técnica del interruptor crepuscular: el rango de ajuste, el retardo y la potencia máxima dependen del modelo.</div>
+
+            <h3 class="section-header">3. Material suministrado / recursos</h3>
+            <ul>
+                <li>Panel didáctico de montaje.</li>
+                <li>1 caja de registro con regleta (F, N, T).</li>
+                <li>1 caja de mecanismo con interruptor unipolar (I).</li>
+                <li>1 interruptor crepuscular de exterior con fotocélula (bornes L, N, N, L1).</li>
+                <li>1 caja de registro con portalámparas y lámpara (L).</li>
+                <li>Tubo corrugado de 16 mm y grapas.</li>
+                <li>Conductores H07V-K de 1,5 mm² en colores normalizados.</li>
+                <li>Herramientas aisladas, pelacables, polímetro y, si está disponible, luxómetro.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">4. Justificación</h3>
+            <p>El interruptor crepuscular es habitual en alumbrado exterior de viviendas, jardines, portales, escaparates y alumbrado público. Combinado con un interruptor horario (Práctica 17) permite apagar a una hora determinada de la noche. Esta práctica permite comprender:</p>
+            <ul class="list-indented">
+                <li>El funcionamiento de un <strong>sensor de luz</strong> (fotocélula) y de su contacto de salida.</li>
+                <li>Los conceptos de <strong>umbral</strong>, <strong>histéresis</strong> y <strong>retardo</strong>.</li>
+                <li>La función del interruptor de servicio y la correcta ubicación del sensor.</li>
+                <li>La verificación y las medidas en un circuito con un aparato electrónico.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">5. Contexto</h3>
+            <table>
+                <thead><tr><th>Aspecto</th><th>Detalle</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Público Objetivo</strong></td><td>1.º CFGM Instalaciones Eléctricas y Automáticas.</td></tr>
+                    <tr><td><strong>Módulo Profesional</strong></td><td>0235. Instalaciones eléctricas interiores.</td></tr>
+                    <tr><td><strong>Duración Estimada</strong></td><td>6–8 horas (teoría + montaje + ajuste, verificación y medidas).</td></tr>
+                    <tr><td><strong>Espacio y Recursos</strong></td><td>Aula-taller con paneles de montaje, interruptores crepusculares, polímetros y luxómetro.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">6. Resultado de Aprendizaje y Criterios de Evaluación</h3>
+            <p><strong>RA1.</strong> Monta la instalación eléctrica de un local de vivienda, analizando el funcionamiento de sus elementos y aplicando la normativa.</p>
+            <table>
+                <thead><tr><th>Código</th><th>Criterio de Evaluación (CE)</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>CE 1.1</strong></td><td>Realiza las medidas eléctricas del circuito (resistencia, tensión e intensidad).</td></tr>
+                    <tr><td><strong>CE 1.4</strong></td><td>Monta los circuitos y comprueba su correcto funcionamiento.</td></tr>
+                    <tr><td><strong>CE 1.5</strong></td><td>Ejecuta las canalizaciones, cajas de registro y cajas de mecanismos con calidad.</td></tr>
+                    <tr><td><strong>CE 1.9</strong></td><td>Verifica el circuito midiendo la resistencia al accionar los mecanismos (abierto y cerrado).</td></tr>
+                </tbody>
+            </table>
+            <p>Referencia curricular: <a href="https://www.juntadeandalucia.es/boja/2009/164/1" target="_blank" rel="noopener noreferrer">Orden de 7 de julio de 2009 (BOJA) ↗</a>. Adaptar a la programación del departamento y a la normativa vigente.</p>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">7. Metodología y Métodos de Enseñanza</h3>
+            <p><strong>Metodología:</strong> Activa, práctica y competencial, basada en Aprendizaje Basado en Retos: interpretar, montar, ajustar, verificar y medir.</p>
+            <ul class="list-indented">
+                <li>Demostración guiada del crepuscular: bornes, potenciómetro de umbral y prueba tapando la fotocélula.</li>
+                <li>Trabajo manipulativo (canalización, cableado del interruptor, crepuscular y lámpara).</li>
+                <li>Simulación interactiva del ciclo día/noche, el umbral y el retardo.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">8. Actividades de Aprendizaje</h3>
+            <table>
+                <thead><tr><th>Fase</th><th>Actividad</th><th>CE</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Teoría</strong> (60 min)</td><td>Interruptor crepuscular: fotocélula, umbral, histéresis y retardo; aplicaciones. Lectura del esquema eléctrico y de montaje.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Canalización</strong> (60 min)</td><td>Caja de registro, caja del interruptor, crepuscular y punto de luz; tubo corrugado.</td><td>CE 1.5</td></tr>
+                    <tr><td><strong>Cableado y conexión</strong> (90 min)</td><td>Conexión del interruptor, el crepuscular y la lámpara <strong>sin tensión</strong>.</td><td>CE 1.4</td></tr>
+                    <tr><td><strong>Verificación</strong> (45 min)</td><td>Interruptor I abierto y cerrado; continuidad de la lámpara y del conductor de protección.</td><td>CE 1.9</td></tr>
+                    <tr><td><strong>Ajuste, prueba y medidas</strong> (60 min)</td><td>Revisión del docente, puesta en tensión, ajuste del umbral, prueba tapando y destapando la fotocélula, medidas.</td><td>CE 1.1, 1.4</td></tr>
+                    <tr><td><strong>Final</strong> (30 min)</td><td>Registro de medidas y grabación del vídeo del montaje.</td><td>CE 1.1, 1.4</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">9. Agrupamientos</h3>
+            <ul class="list-indented">
+                <li><strong>Individual:</strong> Hoja de registro de medidas.</li>
+                <li><strong>Parejas:</strong> Montaje físico (fomenta la cooperación y la revisión mutua).</li>
+                <li><strong>Gran Grupo:</strong> Ubicación correcta del sensor y combinación con interruptor horario.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">10. Atención a la Diversidad e Inclusión</h3>
+            <ul class="list-indented">
+                <li>Uso de <strong>material visual ampliado</strong> y esquemas en colores.</li>
+                <li>Uso de la <strong>simulación interactiva</strong> para el alumnado con dificultades motrices.</li>
+                <li><strong>Andamiaje progresivo</strong>:
+                    <ul>
+                        <li>Nivel Básico: Montaje y prueba tapando la fotocélula.</li>
+                        <li>Nivel Avanzado: Medir con luxómetro el nivel de encendido y apagado y calcular la histéresis; proponer el esquema combinado con interruptor horario.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">11. Evaluación</h3>
+            <h4>Criterios de Evaluación:</h4>
+            <ol>
+                <li>Funcionamiento del circuito (CE 1.4).</li>
+                <li>Calidad de las canalizaciones (CE 1.5).</li>
+                <li>Verificación del circuito con el polímetro (CE 1.9).</li>
+                <li>Medidas eléctricas: resistencia, tensión e intensidad (CE 1.1).</li>
+            </ol>
+            <h4>Instrumentos / Técnicas:</h4>
+            <ul class="list-indented">
+                <li>Rúbrica de desempeño práctico.</li>
+                <li>Lista de cotejo (checklist) para el montaje.</li>
+                <li>Hoja de registro de medidas.</li>
+                <li>Observación directa del trabajo en el taller.</li>
+                <li>Autoevaluación: ¿qué ocurre si la luz de la propia lámpara ilumina la fotocélula? ¿Para qué sirve el retardo?</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">12. Recursos y Materiales</h3>
+            <ul class="list-indented">
+                <li><strong>Hardware:</strong> Panel didáctico, caja de registro con regleta, interruptor unipolar, interruptor crepuscular de exterior, punto de luz, tubo corrugado, conductores H07V-K 1,5 mm², polímetro, luxómetro.</li>
+                <li><strong>Software:</strong> Simulación interactiva de la práctica.</li>
+                <li><strong>Documentación:</strong> Esquema eléctrico y de montaje, hoja técnica del crepuscular, REBT, ITC-BT-09 (alumbrado exterior), ITC-BT-19, ITC-BT-21 e ITC-BT-25.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">13. Seguridad y Normativa</h3>
+            <ul class="list-indented">
+                <li>Montaje, modificaciones y medidas de resistencia <strong>siempre sin tensión</strong>.</li>
+                <li>Aplicación de las <strong>cinco reglas de oro</strong> antes de cualquier manipulación.</li>
+                <li>Prohibido energizar el panel sin la <strong>revisión del docente</strong>.</li>
+                <li>Aunque la lámpara esté apagada (de día), el crepuscular puede <strong>encenderla en cualquier momento</strong> al cambiar la luz: abrir I y cortar la alimentación antes de manipular.</li>
+                <li>En instalación real exterior, utilizar aparatos y cajas con el <strong>grado de protección IP</strong> adecuado y sellar las entradas de tubo.</li>
+                <li>Normativa: REBT, ITC-BT-09 (alumbrado exterior), ITC-BT-19 (colores), ITC-BT-21 (tubos) e ITC-BT-25 (circuitos de vivienda).</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3 class="section-header">14. Entregables</h3>
+            <h4>Obligatorio</h4>
+            <ul class="list-indented">
+                <li>Realiza el <strong>vídeo del montaje</strong> en el taller (3–5 min), mostrando el encendido al tapar la fotocélula, el apagado al destaparla (con su retardo) y el efecto del interruptor I.</li>
+                <li>Entrega la <strong>hoja de registro de medidas</strong>.</li>
+            </ul>
+            <h4>Mejora del circuito (trabajo adicional)</h4>
+            <ol>
+                <li>Dibujar el esquema que combina el crepuscular con el interruptor horario (Práctica 17) para apagar la luz a las 01:00 aunque siga siendo de noche.</li>
+            </ol>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CFGM Instalaciones Eléctricas y Automáticas · Módulo 0235 Instalaciones eléctricas interiores</p>
+    </footer>
+
+    <button type="button" class="btn-imprimir" onclick="window.print()" aria-label="Imprimir esta página">&#128424; Imprimir</button>
+</body>
+</html>
